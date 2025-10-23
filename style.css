@@ -1,0 +1,470 @@
+/* --- Global Styles & Variables --- */
+:root {
+    --primary-color: #F1A501;
+    --secondary-color: #DF6951;
+    --text-dark: #181E4B;
+    --text-light: #848487;
+    --font-primary: 'Volkhov', serif;
+    --font-secondary: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-secondary);
+    color: var(--text-light);
+    background-color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-primary);
+    color: var(--text-dark);
+}
+
+.section-subtitle {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-light);
+    text-transform: uppercase;
+}
+
+.section-title {
+    font-size: 3.125rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    line-height: 1.2;
+}
+
+
+/* --- Header & Navigation --- */
+.navbar-brand {
+   width: 6%;
+    
+}
+
+.nav-link {
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: var(--secondary-color);
+}
+
+.navbar .btn-outline-dark {
+    border: 1px solid var(--text-dark);
+    color: var(--text-light);
+    padding: 0.5rem 1.2rem;
+}
+
+
+/* --- Hero Section --- */
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding-top: 4rem;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: -150px;
+    width: 700px;
+    height: 700px;
+    background: #FFF1DA;
+    filter: blur(80px);
+    z-index: -1;
+    border-radius: 50%;
+}
+
+.hero-subtitle {
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+.hero-title {
+    font-size: 5.25rem;
+    line-height: 1.1;
+    color: var(--text-dark);
+}
+
+.hero-text {
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 480px;
+}
+
+.btn-warning {
+    background-color: var(--primary-color);
+    border: none;
+    padding: 1rem 1.5rem;
+    font-weight: 500;
+}
+
+.play-demo-btn {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+.play-demo-btn i {
+    background-color: var(--secondary-color);
+    color: white;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin-right: 1rem;
+    box-shadow: 0 15px 30px rgba(223, 105, 81, 0.3);
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    background-image: url('./img/Group\ 51.png');
+    background-repeat: no-repeat;
+}
+
+
+/* --- Services Section --- */
+.services {
+    position: relative;
+}
+
+.services::after {
+    content: '';
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 100px;
+    height: 100px;
+    background-image: url('./img/Group\ 4.png'); /* A plus pattern image */
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.service-card {
+    padding: 2.5rem 1.5rem;
+    border-radius: 36px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.service-card h5 {
+    margin-top: 1.5rem;
+    font-family: var(--font-secondary);
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.service-card p {
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+.service-icon {
+    height: 60px;
+}
+
+.service-card.active {
+    background-color: #fff;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+    overflow:auto;
+}
+
+.service-card.active::before {
+    content: '';
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    width: 100px;
+    height: 100px;
+    background-color: #dfdddd;
+    border-radius: 0px 110px 0px 38px;
+    z-index: -1;
+}
+
+/* --- Destinations Section --- */
+.destination-card {
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.destination-card .card-body {
+    background-color: #fff;
+    text-align: left;
+    padding: 1.5rem;
+}
+.destination-card .card-title {
+    font-family: var(--font-secondary);
+    font-weight: 500;
+}
+.destination-card i {
+    color: var(--text-dark);
+    margin-right: 0.5rem;
+}
+
+
+/* --- Booking Steps Section --- */
+.step {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.step-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    display: grid;
+    place-items: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.step-icon.yellow { background-color: #F0BB1F; }
+.step-icon.red { background-color: #F15A2B; }
+.step-icon.blue { background-color: #006380; }
+
+.step h6 {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+}
+
+.trip-card {
+    background-color: #fff;
+    padding: 1.2rem;
+    border-radius: 26px;
+    position: relative;
+}
+
+.trip-details {
+    margin-top: 1rem;
+}
+
+.trip-details p {
+    margin-bottom: 1rem;
+}
+
+.trip-icons i {
+    background-color: #f5f5f5;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: inline-grid;
+    place-items: center;
+    margin-right: 0.5rem;
+}
+
+
+/* --- Testimonials Section --- */
+.testimonial-content {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+.testimonial-content::before {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: -15px;
+    width: 50px;
+    height: 50px;
+    background-image: url('img/Image.png'); /* Use avatar image */
+    background-size: cover;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+.testimonial-content h5 {
+    margin-top: 1rem;
+    font-family: var(--font-secondary);
+    font-weight: 600;
+}
+.testimonial-nav {
+    position: absolute;
+    bottom: -2rem;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* --- Partners Section --- */
+.partner-logo {
+    max-height: 40px;
+    filter: grayscale(100%);
+    opacity: 0.6;
+    transition: all 0.3s ease;
+}
+
+.partner-logo:hover {
+    filter: none;
+    opacity: 1;
+}
+
+/* --- Subscribe Section --- */
+.subscribe-section {
+    background-color: #F9F7FE;
+    border-radius: 129px 20px 20px 20px;
+    padding: 4rem 2rem;
+    position: relative;
+}
+
+.subscribe-section::before {
+    content: '\f1d8'; /* Plane icon from Font Awesome */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    top: -1.2rem;
+    right: -1.5rem;
+    color: white;
+    background-color: #747DEF;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 1.5rem;
+    transform: rotate(-15deg);
+}
+
+.subscribe-section h4 {
+    color: var(--text-light);
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: var(--font-secondary);
+    font-weight: 600;
+}
+
+.subscribe-form {
+    display: flex;
+    max-width: 600px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+.subscribe-form .form-control {
+    border: none;
+    background: transparent;
+    padding-left: 1.5rem;
+}
+.subscribe-form .form-control::placeholder {
+    background: url('https://api.iconify.design/solar/letter-linear.svg') no-repeat left center;
+    background-size: 20px;
+    padding-left: 30px;
+}
+
+.subscribe-form .form-control:focus {
+    box-shadow: none;
+}
+
+.btn-subscribe {
+    background: linear-gradient(180deg, #FF946D 0%, #FF7D68 100%);
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 10px;
+}
+
+
+/* --- Footer --- */
+footer a {
+    text-decoration: none;
+    color: var(--text-light);
+    line-height: 2.5;
+}
+
+footer a:hover {
+    color: var(--secondary-color);
+}
+
+footer h5 {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.footer-brand {
+    font-size: 1.5rem;
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 41px;
+    height: 41px;
+    border-radius: 50%;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    color: #080809;
+    margin-right: 0.5rem;
+}
+
+.social-icons a:hover {
+    background: linear-gradient(180deg, #FF946D 0%, #FF7D68 100%);
+    color: white;
+}
+.app-stores img {
+    height: 35px;
+    margin-right: 0.5rem;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 3.5rem;
+    }
+    .hero {
+        text-align: center;
+    }
+    .hero-image {
+        margin-top: 3rem;
+    }
+    .section-title {
+        font-size: 2.5rem;
+    }
+    .partners .col {
+        flex-basis: 33.33%;
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .service-card {
+        margin-bottom: 2rem;
+    }
+    .destination-card {
+        margin-bottom: 2rem;
+    }
+    .booking-steps .col-lg-6 {
+        text-align: center;
+    }
+    .trip-card {
+        margin-top: 3rem;
+    }
+    .testimonials .col-lg-6 {
+        text-align: center;
+    }
+    .testimonial-nav {
+        position: static;
+        flex-direction: row;
+        justify-content: center;
+        margin-top: 1rem;
+    }
+    .footer .col-lg-2 {
+        margin-bottom: 2rem;
+    }
+}
